@@ -1,98 +1,148 @@
 # MONU Planner Website
 
-A clean, professional website for MONU Planner - your personal planning companion.
+The official marketing and compliance website for **MONU Planner**, a personal planning app focused on clarity, structure, and long-term consistency.
 
-## 🚀 What's Included
+This repository contains the public-facing landing page as well as required legal pages for OAuth and App Store submission.
 
-- **Landing Page** (`index.html`) - Showcases your app features and download options
-- **Privacy Policy** (`privacy.html`) - Required for Google OAuth and App Store
-- **Terms of Service** (`terms.html`) - Legal protection and App Store compliance
-- **Modern Design** - Clean, responsive design with Tailwind-inspired CSS
-- **Mobile Optimized** - Works perfectly on all devices
+---
 
-## 📁 File Structure
+## Overview
 
-```
+This website serves three core purposes:
+
+- Present MONU Planner in a clean, professional manner
+- Satisfy Google OAuth and App Store compliance requirements
+- Provide a lightweight, fast-loading web presence that complements the app
+
+The implementation is intentionally simple, static, and dependency-free.
+
+---
+
+## What’s Included
+
+- **Landing Page** (`index.html`)  
+  Introduces MONU Planner, its value proposition, and download options.
+
+- **Privacy Policy** (`privacy.html`)  
+  Required for Google OAuth verification and App Store approval.
+
+- **Terms of Service** (`terms.html`)  
+  Covers usage terms and legal protections.
+
+- **Responsive Design**  
+  Optimized for desktop, tablet, and mobile devices.
+
+---
+
+## File Structure
+
 monu-website/
-├── index.html          # Main landing page
-├── privacy.html        # Privacy policy page
-├── terms.html          # Terms of service page
-├── style.css           # Main stylesheet
-├── script.js           # Interactive features
-└── README.md           # This file
-```
+- index.html          # Main landing page
+- privacy.html        # Privacy policy
+- terms.html          # Terms of service
+- style.css           # Stylesheet
+- script.js           # Lightweight interactivity
+- README.md           # Project documentation
 
-## 🎨 Features
+---
 
-- **Professional Design** - Modern, clean aesthetic that matches your app
-- **Responsive Layout** - Works on desktop, tablet, and mobile
-- **Smooth Animations** - Subtle hover effects and scroll animations
-- **SEO Optimized** - Proper meta tags and semantic HTML
-- **Fast Loading** - Lightweight and optimized for performance
+## Design Notes
 
-## 🔧 Customization
+- Clean, minimal visual language aligned with the MONU app
+- Responsive layout using modern CSS
+- Subtle transitions focused on clarity, not decoration
+- Semantic HTML for accessibility and SEO
+- Optimized for fast load times
 
-### Colors
-The main brand color is `#6366f1` (indigo). You can change this in `style.css` by updating the CSS variables.
+---
+
+## Customization
+
+### Branding and Colors
+
+The primary brand color is defined as `#6366f1` (indigo).  
+You can update this in `style.css` via the CSS variables at the top of the file.
 
 ### Content
-- Update app features in the features section
-- Change contact information in the footer
-- Modify the hero section text to match your app's messaging
+
+- Update feature descriptions directly in `index.html`
+- Modify copy to reflect product updates or positioning changes
+- Adjust footer contact information as needed
 
 ### App Store Link
-When your app is published, update the App Store button in `index.html` with your actual App Store URL.
 
-## 🌐 Deployment
+Once published, replace the placeholder App Store URL in `index.html` with the live listing.
 
-### Option 1: GitHub Pages (Free)
-1. Create a new GitHub repository
-2. Upload these files to the repository
-3. Go to Settings → Pages
-4. Select source branch (usually `main`)
-5. Your site will be available at `https://username.github.io/repository-name`
+---
 
-### Option 2: Your Domain (monu-planner.com)
-1. Upload these files to your web hosting provider
-2. Point your domain to the hosting
-3. Your site will be available at `https://www.monu-planner.com`
+## Deployment
 
-### Option 3: Netlify/Vercel (Free)
-1. Drag and drop the `monu-website` folder to Netlify or Vercel
-2. Get a free subdomain (e.g., `monu-planner.netlify.app`)
-3. Optionally connect your custom domain
+### GitHub Pages
 
-## 📱 Google OAuth Setup
+1. Create a public GitHub repository
+2. Upload the contents of this project
+3. Go to **Settings → Pages**
+4. Select the `main` branch as the source
+5. The site will be available at  
+   https://username.github.io/repository-name
 
-This website provides the required pages for Google OAuth:
+### Custom Domain
 
-1. **Application Home Page**: `https://www.monu-planner.com/`
-2. **Privacy Policy**: `https://www.monu-planner.com/privacy.html`
-3. **Terms of Service**: `https://www.monu-planner.com/terms.html`
+1. Upload the files to your hosting provider
+2. Point the domain (e.g. monu-planner.com) to the hosting service
+3. Enable HTTPS
 
-## 🍎 App Store Requirements
+### Netlify or Vercel
 
-The website meets App Store submission requirements:
-- ✅ Privacy Policy page
-- ✅ Terms of Service page
-- ✅ Professional landing page
-- ✅ Contact information
-- ✅ Clear app description
+1. Deploy the project directory as a static site
+2. Use default build settings
+3. Optionally attach a custom domain
 
-## 🎯 Next Steps
+---
 
-1. **Deploy the website** to your domain or hosting provider
-2. **Update Google OAuth** with your website URLs
-3. **Customize content** to match your app's specific features
-4. **Add App Store link** when your app is published
-5. **Test on different devices** to ensure responsiveness
+## Google OAuth Compliance
 
-## 📞 Support
+This site provides the required URLs for Google OAuth verification:
 
-If you need help customizing or deploying the website:
+- **Application Home Page**  
+  https://www.monu-planner.com/
+
+- **Privacy Policy**  
+  https://www.monu-planner.com/privacy.html
+
+- **Terms of Service**  
+  https://www.monu-planner.com/terms.html
+
+---
+
+## App Store Compliance
+
+This website satisfies common App Store submission requirements:
+
+- Public landing page
+- Privacy Policy
+- Terms of Service
+- Clear product description
+- Contact information
+
+---
+
+## Next Steps
+
+- Deploy the website to your preferred hosting provider
+- Register URLs in Google OAuth configuration
+- Update copy as the product evolves
+- Add the App Store link when available
+
+---
+
+## Support
+
+For questions or updates related to this website:
+
 - Email: support@monu-planner.com
 - Website: https://www.monu-planner.com
 
 ---
 
-**Built with ❤️ for MONU Planner**
+Built as a stable, compliant, and intentionally minimal web presence for MONU Planner.
