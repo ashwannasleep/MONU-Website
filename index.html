@@ -3,375 +3,230 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MONU Planner - Your Personal Planning Companion</title>
-    <meta name="description" content="Plan your day, set goals, and track habits with MONU Planner. Available on iOS App Store.">
+    <title>MONU — Plan your life, one moment at a time</title>
+    <meta name="description" content="MONU is a calm, intentional iOS planner. Today, Vision, Bucket List and a focus timer — where your daily habits connect to who you're becoming. Free on the App Store.">
+    <meta property="og:title" content="MONU — moment & you">
+    <meta property="og:description" content="A calm iOS planner where daily habits connect to your dreams. Free on the App Store.">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Header -->
     <header class="header">
         <nav class="nav">
-            <div class="nav-container">
-                <div class="logo">
-                    <h1>MONU</h1>
-                </div>
+            <div class="nav-container container">
+                <a href="#" class="logo">MONU</a>
                 <ul class="nav-links">
                     <li><a href="#features">Features</a></li>
-                    <li><a href="#download">Download</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#philosophy">Philosophy</a></li>
                     <li><a href="privacy.html">Privacy</a></li>
                     <li><a href="terms.html">Terms</a></li>
                 </ul>
+                <a href="https://apps.apple.com/us/app/monu-planner/id6749670778" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Get the app</a>
             </div>
         </nav>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero">
-        <div class="hero-container">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-container container">
             <div class="hero-content">
-                <h1 class="hero-title">Plan Your Life, One Moment at a Time</h1>
-                <p class="hero-tagline">moment & you</p>
-                <p class="hero-subtitle">MONU Planner helps you organize daily tasks, monthly goals, and yearly objectives in one beautiful, intuitive interface.</p>
+                <p class="eyebrow">moment &amp; you</p>
+                <h1 class="hero-title">Plan your life,<br>one <em>moment</em> at a time.</h1>
+                <p class="hero-subtitle">MONU is a calm iOS planner where your daily tasks and habits connect to the person you're becoming — today, this week, this year, and someday.</p>
                 <div class="hero-buttons">
-                    <a href="https://apps.apple.com/us/app/monu-planner/id6749670778" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Download on App Store</a>
-                    <a href="#features" class="btn btn-secondary">Learn More</a>
+                    <a href="https://apps.apple.com/us/app/monu-planner/id6749670778" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                        <svg class="apple-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                        Download on the App Store
+                    </a>
+                    <a href="#features" class="btn btn-secondary">See what's inside</a>
                 </div>
+                <p class="hero-meta">Free · No ads · Your data stays yours</p>
             </div>
+
+            <!-- Real app screenshot in a phone frame -->
             <div class="hero-image">
-                <div class="iphone-mockup">
-                    <div class="iphone-frame">
-                        <div class="iphone-notch"></div>
-                        <div class="iphone-screen">
-                            <div class="app-content">
-                                <!-- Main Menu View -->
-                                <div class="app-view" id="main-menu">
-                                    <div class="app-header">
-                                        <div class="monu-title">MONU</div>
-                                        <div class="app-subtitle">moment & you</div>
-                                    </div>
-                                    <div class="app-menu">
-                                        <div class="menu-item">
-                                            <div class="menu-title">Dashboard</div>
-                                            <div class="menu-description">See an overview of all your progress.</div>
-                                        </div>
-                                        <div class="menu-item">
-                                            <div class="menu-title">Yearly Overview</div>
-                                            <div class="menu-description">Set your vision for the year.</div>
-                                        </div>
-                                        <div class="menu-item">
-                                            <div class="menu-title">Monthly Planner</div>
-                                            <div class="menu-description">Break down your year into focused months.</div>
-                                        </div>
-                                        <div class="menu-item">
-                                            <div class="menu-title">Daily Plan</div>
-                                            <div class="menu-description">Organize your to‑dos and priorities.</div>
-                                        </div>
-                                        <div class="menu-item">
-                                            <div class="menu-title">Habits</div>
-                                            <div class="menu-description">Build your habits with structure.</div>
-                                        </div>
-                                        <div class="menu-item">
-                                            <div class="menu-title">Future Vision</div>
-                                            <div class="menu-description">Dream and map your long‑term goals.</div>
-                                        </div>
-                                        <div class="menu-item">
-                                            <div class="menu-title">Bucket List</div>
-                                            <div class="menu-description">List your big life goals & fun ideas.</div>
-                                        </div>
-                                        <div class="menu-item">
-                                            <div class="menu-title">Pomodoro</div>
-                                            <div class="menu-description">Work with rhythm. Breathe between tasks.</div>
-                                        </div>
-                                        <div class="menu-item">
-                                            <div class="menu-title">User Guide</div>
-                                            <div class="menu-description">Your guide to mindful planning with MONU.</div>
-                                        </div>
-                                    </div>
-                                </div>
-
-
-                            </div>
-                        </div>
+                <div class="phone">
+                    <div class="phone-screen">
+                        <img src="screenshots/today.png" alt="MONU Today screen" class="phone-shot">
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-
-
-    <!-- Elegant Learn More Section -->
-    <section class="elegant-learn-more">
-        <div class="container">
-            <div class="learn-header">
-                <h2 class="learn-title">The MONU Experience</h2>
-                <p class="learn-subtitle">Where intention meets execution</p>
-            </div>
-            
-            <div class="learn-grid">
-                <div class="learn-card">
-                    <div class="card-visual">
-                        <div class="visual-element"></div>
-                    </div>
-                    <h3>Intentional Design</h3>
-                    <p>Every feature crafted with purpose, inspired by minimalist philosophy and mindful productivity principles.</p>
-                </div>
-                
-                <div class="learn-card">
-                    <div class="card-visual">
-                        <div class="visual-element"></div>
-                    </div>
-                    <h3>Inspired by Ali Abdall</h3>
-                    <p>Built on the revolutionary principles of mindful productivity and intentional living that have transformed millions of lives worldwide.</p>
-                </div>
-                
-                <div class="learn-card">
-                    <div class="card-visual">
-                        <div class="visual-element"></div>
-                    </div>
-                    <h3>Transform Your Life</h3>
-                    <p>Turn daily planning from a chore into a meaningful practice of self-awareness and growth.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Ali Abdall Inspiration Section -->
-    <section class="ali-abdall-section">
-        <div class="container">
-            <div class="abdall-header">
-                <h2 class="abdall-title">The Mind Behind MONU</h2>
-                <p class="abdall-subtitle">Inspired by the revolutionary work of Ali Abdall</p>
-            </div>
-            
-            <div class="abdall-content">
-                <div class="abdall-quote">
-                    <blockquote>
-                        "Productivity isn't about doing more—it's about doing what matters most with intention and presence."
-                        <cite>— Ali Abdall</cite>
-                    </blockquote>
-                </div>
-                
-                <div class="abdall-principles">
-                    <h3>Core Principles That Shape MONU</h3>
-                    <div class="principles-grid">
-                        <div class="principle-item">
-                            <h4>Mindful Awareness</h4>
-                            <p>Every feature in MONU is designed to bring you back to the present moment, helping you make conscious choices about how you spend your time.</p>
-                        </div>
-                        <div class="principle-item">
-                            <h4>Intentional Design</h4>
-                            <p>Following Ali's philosophy, MONU eliminates distractions and focuses on what truly matters, creating a planning experience that feels purposeful and meaningful.</p>
-                        </div>
-                        <div class="principle-item">
-                            <h4>Purposeful Living</h4>
-                            <p>Transform daily planning from a mechanical task into a mindful practice that aligns with your deeper values and life vision.</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="abdall-impact">
-                    <h3>Why This Matters</h3>
-                    <p>Ali Abdall's groundbreaking approach has helped millions break free from the cycle of busyness and rediscover what productivity truly means. MONU brings these life-changing principles to your daily planning, helping you create a life that's not just productive, but meaningful.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features Section -->
+    <!-- Features -->
     <section id="features" class="features">
         <div class="container">
-            <h2 class="section-title">Why Choose MONU?</h2>
+            <p class="eyebrow center">What's inside</p>
+            <h2 class="section-title">Four tabs. Nothing you won't use.</h2>
+            <p class="section-sub">MONU 2.0 is a ground-up redesign — calm, focused, and built around one idea: your small daily actions should ladder up to your biggest dreams.</p>
+
             <div class="features-grid">
                 <div class="feature-card">
-                    <div class="feature-visual">
-                        <div class="feature-element"></div>
-                    </div>
-                    <h3>Daily Planning</h3>
-                    <p>Organize your day with an intuitive task manager that adapts to your workflow.</p>
+                    <div class="feature-icon tone-blue">◉</div>
+                    <h3>Today, at a glance</h3>
+                    <p>Your intention, habits, tasks and calendar in one calm view. Switch between Day, Week and Month — every date is tappable to plan ahead.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-visual">
-                        <div class="feature-element"></div>
-                    </div>
-                    <h3>Calendar Sync</h3>
-                    <p>Seamlessly integrate with Apple Calendar and Google Calendar for a unified experience.</p>
+                    <div class="feature-icon tone-purple">◎</div>
+                    <h3>Vision &amp; dreams</h3>
+                    <p>Write who you're becoming, then break each dream into small, keepable habits. See it all as a list — or as an Ohtani-style Mandalart grid.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-visual">
-                        <div class="feature-element"></div>
-                    </div>
-                    <h3>Goal Tracking</h3>
-                    <p>Set monthly and yearly goals with progress tracking and milestone celebrations.</p>
+                    <div class="feature-icon tone-orange">▤</div>
+                    <h3>A real bucket list</h3>
+                    <p>Because life isn't only work. Sort your somedays into Need, Want, Adventure and Growth, and tick them off as you live them.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-visual">
-                        <div class="feature-element"></div>
-                    </div>
-                    <h3>Habit Building</h3>
-                    <p>Build lasting habits with our intelligent habit tracker and reminder system.</p>
+                    <div class="feature-icon tone-green">◷</div>
+                    <h3>Focus timer</h3>
+                    <p>A gentle Pomodoro built in. Pick 15, 25, 45 or 60 minutes, minimize it and keep working — it resumes right where you left off.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-visual">
-                        <div class="feature-element"></div>
-                    </div>
-                    <h3>Focus Tools</h3>
-                    <p>Stay productive with Pomodoro timer and focus sessions to maximize your efficiency.</p>
+                    <div class="feature-icon tone-blue">▦</div>
+                    <h3>Calendar sync</h3>
+                    <p>Bring your Apple and Google events into your day, week and month — merged and de-duplicated so nothing shows up twice.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-visual">
-                        <div class="feature-element"></div>
-                    </div>
-                    <h3>Privacy First</h3>
-                    <p>Your data stays on your device. We never share your personal information.</p>
+                    <div class="feature-icon tone-pink">◱</div>
+                    <h3>Home-screen widget</h3>
+                    <p>Your progress ring, streak and top tasks right on your home screen. A quiet nudge toward the day you meant to have.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Download Section -->
+    <!-- Screenshot gallery -->
+    <section class="gallery">
+        <div class="container">
+            <p class="eyebrow center">See it in action</p>
+            <h2 class="section-title">Calm on the surface.<br>Deep underneath.</h2>
+            <div class="gallery-grid">
+                <figure class="shot"><div class="phone sm"><div class="phone-screen"><img src="screenshots/today.png" alt="Today"></div></div><figcaption>Your day, at a glance</figcaption></figure>
+                <figure class="shot"><div class="phone sm"><div class="phone-screen"><img src="screenshots/vision.png" alt="Vision"></div></div><figcaption>Dreams, broken into habits</figcaption></figure>
+                <figure class="shot"><div class="phone sm"><div class="phone-screen"><img src="screenshots/mandala.png" alt="Mandalart grid"></div></div><figcaption>The Mandalart vision grid</figcaption></figure>
+                <figure class="shot"><div class="phone sm"><div class="phone-screen"><img src="screenshots/bucket.png" alt="Bucket list"></div></div><figcaption>A real bucket list</figcaption></figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy — why MONU is different -->
+    <section id="philosophy" class="philosophy">
+        <div class="container">
+            <div class="philosophy-inner">
+                <p class="eyebrow center">Why MONU is different</p>
+                <h2 class="section-title">Every planner tracks what you did.<br>MONU tracks who you're becoming.</h2>
+                <p class="section-sub">Todoist, Things, Notion — brilliant inboxes for tasks. But they forget the point. In MONU your dreams sit at the top. Each one breaks into small, keepable habits. Those habits show up on your Today. And every time you keep one, the dream you're chasing moves a little closer. That connection — from someday, all the way down to this morning — is the whole app.</p>
+
+                <blockquote class="pull-quote">
+                    “You do not rise to the level of your goals. You fall to the level of your systems.”
+                    <cite>Atomic Habits</cite>
+                </blockquote>
+
+                <div class="principles">
+                    <div class="principle">
+                        <h4>Progress is consistency</h4>
+                        <p>A dream doesn't advance when you check a box — it advances as its habits become consistent. Keep a habit for 21 days and it's built. You watch yourself change, not just clear a list.</p>
+                    </div>
+                    <div class="principle">
+                        <h4>The Mandalart method</h4>
+                        <p>Shohei Ohtani's 3&times;3 goal grid, built right in. Your vision at the centre, eight dreams around it — one screen that holds a whole year of intention.</p>
+                    </div>
+                    <div class="principle">
+                        <h4>Only four tabs</h4>
+                        <p>No feature soup, no clutter, no dashboard fatigue. We cut everything that didn't earn its place — including features we'd already built. What's left is what matters.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download -->
     <section id="download" class="download">
         <div class="container">
-            <h2 class="section-title">Get Started Today</h2>
-            <p class="download-subtitle">Join thousands of users who have transformed their planning with MONU</p>
-            <div class="download-content">
-                <div class="app-store-badge">
-                    <a href="https://apps.apple.com/us/app/monu-planner/id6749670778" class="store-link" target="_blank" rel="noopener noreferrer">
-                        <div class="store-button">
-                            <div class="store-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-                                </svg>
-                            </div>
-                            <div class="store-text">
-                                <div class="store-label">Download on the</div>
-                                <div class="store-name">App Store</div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
+            <div class="download-card">
+                <p class="eyebrow center">This is your moment</p>
+                <h2 class="section-title">Start planning with intention.</h2>
+                <p class="section-sub">Free on the App Store. iPhone, iOS 18 and up.</p>
+                <a href="https://apps.apple.com/us/app/monu-planner/id6749670778" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+                    <svg class="apple-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                    Download on the App Store
+                </a>
                 <div class="download-features">
-                    <div class="download-feature">
-                        <span class="check">✓</span>
-                        <span>Free to download</span>
-                    </div>
-                    <div class="download-feature">
-                        <span class="check">✓</span>
-                        <span>No ads or tracking</span>
-                    </div>
-                    <div class="download-feature">
-                        <span class="check">✓</span>
-                        <span>Works offline</span>
-                    </div>
+                    <span>✓ Free to download</span>
+                    <span>✓ No ads or tracking</span>
+                    <span>✓ Works offline</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Form Section -->
+    <!-- Contact -->
     <section id="contact" class="contact-section">
         <div class="container">
-            <div class="contact-header">
-                <h2 class="section-title">Get in Touch</h2>
-                <p class="contact-subtitle">Have questions or need support? We'd love to hear from you!</p>
-            </div>
-            
+            <p class="eyebrow center">Get in touch</p>
+            <h2 class="section-title">Questions? We'd love to hear from you.</h2>
             <div class="contact-content">
                 <div class="contact-info">
-                    <h3>Contact Information</h3>
                     <div class="contact-item">
-                        <div class="contact-icon">📧</div>
+                        <div class="contact-icon">@</div>
                         <div>
                             <h4>Email</h4>
                             <p><a href="mailto:contactmonuplanner@gmail.com">contactmonuplanner@gmail.com</a></p>
                         </div>
                     </div>
                     <div class="contact-item">
-                        <div class="contact-icon">💬</div>
+                        <div class="contact-icon">&mdash;</div>
                         <div>
-                            <h4>Response Time</h4>
-                            <p>We typically respond within 24 hours</p>
+                            <h4>Response time</h4>
+                            <p>We typically reply within 24 hours.</p>
                         </div>
                     </div>
                 </div>
-                
+
                 <form class="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
                     <div class="form-group">
-                        <label for="name">Name *</label>
+                        <label for="name">Name</label>
                         <input type="text" id="name" name="name" required>
                     </div>
-                    
                     <div class="form-group">
-                        <label for="email">Email *</label>
+                        <label for="email">Email</label>
                         <input type="email" id="email" name="email" required>
                     </div>
-                    
                     <div class="form-group">
-                        <label for="subject">Subject</label>
-                        <select id="subject" name="subject">
-                            <option value="">Select a topic</option>
-                            <option value="general">General Question</option>
-                            <option value="support">Technical Support</option>
-                            <option value="feature">Feature Request</option>
-                            <option value="feedback">Feedback</option>
-                            <option value="other">Other</option>
-                        </select>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" required placeholder="Tell us how we can help…"></textarea>
                     </div>
-                    
-                    <div class="form-group">
-                        <label for="message">Message *</label>
-                        <textarea id="message" name="message" rows="5" required placeholder="Tell us how we can help you..."></textarea>
-                    </div>
-                    
-                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <button type="submit" class="btn btn-primary">Send message</button>
                 </form>
             </div>
         </div>
     </section>
 
-
-
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>MONU Planner</h3>
-                    <p>Your personal planning companion for a more organized life.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Legal</h4>
-                    <ul>
-                        <li><a href="privacy.html">Privacy Policy</a></li>
-                        <li><a href="terms.html">Terms of Service</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Support</h4>
-                    <ul>
-                        <li><a href="mailto:support@monu-planner.com">Contact Us</a></li>
-                        <li><a href="#features">Features</a></li>
-                    </ul>
-                </div>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">MONU</div>
+                <p>moment &amp; you</p>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 MONU Planner. All rights reserved.</p>
-                <p>Support: <a href="mailto:contactmonuplanner@gmail.com">contactmonuplanner@gmail.com</a></p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="#features">Features</a>
+                <a href="mailto:contactmonuplanner@gmail.com">Contact</a>
             </div>
-            
-
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 MONU. Made with intention.</p>
         </div>
     </footer>
 
-    <!-- Back to Top Button -->
-    <button id="back-to-top" class="back-to-top-btn" aria-label="Back to top">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>
-        </svg>
-    </button>
-
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Back to top">↑</button>
     <script src="script.js"></script>
 </body>
 </html>
