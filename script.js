@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // confirmed IntersectionObserver works, so content is never hidden by
   // a failed animation.
   if ('IntersectionObserver' in window) {
-    const revealables = document.querySelectorAll('.tile, .step');
+    const revealables = document.querySelectorAll('.feature-card, .principle, .shot');
     const observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
@@ -47,26 +47,6 @@ document.addEventListener('DOMContentLoaded', function () {
           '<a href="mailto:' + to + '">' + to + '</a>.';
       }
     });
-  }
-
-  // Highlights carousel: arrow buttons scroll one card at a time.
-  const track = document.getElementById('hl-track');
-  const prev = document.getElementById('hl-prev');
-  const next = document.getElementById('hl-next');
-  if (track && prev && next) {
-    const step = function () {
-      const card = track.querySelector('.hl-card');
-      return card ? card.getBoundingClientRect().width + 20 : 300;
-    };
-    const update = function () {
-      prev.disabled = track.scrollLeft <= 4;
-      next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
-    };
-    prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
-    next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
-    track.addEventListener('scroll', update, { passive: true });
-    window.addEventListener('resize', update);
-    update();
   }
 
   // Back-to-top button.
