@@ -29,10 +29,11 @@ monu-website/
 ├── style.css           # Stylesheet (design tokens at the top)
 ├── script.js           # Progressive enhancement only
 ├── screenshots/        # Real app screenshots used on the page
-│   ├── today.png
+│   ├── today.png       # from the app's AppStore/raw captures, 660px wide
+│   ├── week.png
+│   ├── month.png
 │   ├── vision.png
-│   ├── mandala.png
-│   └── bucket.png
+│   └── review.png
 ├── CNAME               # Custom domain for GitHub Pages
 └── README.md
 ```
